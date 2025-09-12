@@ -13,8 +13,27 @@ $anoNascimento = 2006;
 $idade = 2025 - $anoNascimento;
 echo "<br> idade: " . $idade;
 
-// o php permite inhetar variaveis dentro de textos com aspas duplas
+// o php permite injetar variaveis dentro de textos com aspas duplas
 echo "<p> Meu nome é $nome, nasci em $anoNascimento e tenho $idade anos.</p>";
+
+echo gettype($idade); // mostra a variavel 
+
+echo "<br>";
+
+var_dump($idade);
+echo "<br>";
+var_dump(is_float($idade));//false
+echo "<br>";
+var_dump(is_int($idade));//true
+echo "<br>";
+var_dump(is_string($idade));//false
+
+$numeroComoTexto = "1234";
+$numeroConvertido = (int)$numeroComoTexto;
+
+echo $numeroConvertido;
+
+
 ?>
 
 <!-- aqui vai o código html -->
